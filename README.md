@@ -18,4 +18,4 @@ One question behind my work is **how much classroom detail do we need to model v
 
 I work in C++ and Python, from scaling finite element simulations on supercomputers to evaluating machine learning models for physical systems. I’m particularly interested in CFD validation, scientific ML benchmarks and tools that make computational results easier to reproduce.
 
-[Research and publications](https://jamesafful.github.io/) · [LinkedIn](https://www.linkedin.com/in/james-afful/)
+[Research and publications](https://jamesafful.github.io/) · [LinkedIn](https://www.linkedin.com/in/james-afful-745247179/)
